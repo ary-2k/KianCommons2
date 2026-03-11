@@ -44,8 +44,8 @@ namespace KianCommons {
             return false;
         }
 
-        public static bool IsAnyFlagSet(DynamicFlags flags, DynamicFlags flags2) {
-            return !DynamicFlags.Check(flags, new DynamicFlags(EMPTY_FLAGS), flags2);
+        public static bool IsAnyFlagSet(DynamicFlags<byte> flags, DynamicFlags<byte> flags2) {
+            return DynamicFlags<byte>.CheckAny(flags, new DynamicFlags<byte>(EMPTY_FLAGS), flags2);
         }
 
 
